@@ -11,8 +11,24 @@
 
 A zero-dependency userscript that eliminates lag in long **Gemini Web** and **NotebookLM** conversations. Single file, native Gemini Material 3 UI, automatic light/dark theme sync.
 
-![Control Panel & Chat Column Width Slider](./docs/images/overview-light.png)
-![Dark Theme: Right-Side Timeline Rail & Instant Search](./docs/images/overview-dark.png)
+## Live Demos (100k+ Node Math Chat)
+
+**Right-Side Timeline Rail: Hover preview & instant jump across hibernated turns**
+
+![Timeline rail jump demo](./docs/images/demo-rail.gif)
+
+**Zero-Lag Native Typing (123k DOM nodes offloaded)**
+
+![Smooth native IME typing demo](./docs/images/demo-typing.gif)
+
+**Smooth Scrolling Through Heavy KaTeX Equations**
+
+![Smooth scrolling demo](./docs/images/demo-scroll.gif)
+
+**Light / Dark Native UI, Control Panel & Instant Full-Chat Search (`Alt+F`)**
+
+![Light mode: 92.9k nodes saved](./docs/images/overview-light.png)
+![Dark mode: instant memory search and control panel](./docs/images/overview-dark.png)
 
 ## Features
 

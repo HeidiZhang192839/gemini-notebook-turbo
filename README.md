@@ -11,8 +11,24 @@
 
 让 **Gemini 网页端** 和 **NotebookLM** 的长对话不再卡顿的油猴脚本。单文件零依赖，界面贴近 Gemini 原生 Material 3 风格，自动跟随明暗主题。
 
-![控制面板与对话栏宽度调节](./docs/images/overview-light.png)
-![深色主题：右侧快捷拉条与全文闪搜](./docs/images/overview-dark.png)
+## 实测效果（10 万+ 节点长公式对话）
+
+**右侧快捷拉条：悬停预览 & 一键唤醒跳转**
+
+![右侧快捷拉条跳转演示](./docs/images/demo-rail.gif)
+
+**原生输入框打字：省下 123k 节点，中文输入零延迟**
+
+![长对话原生输入框流畅打字](./docs/images/demo-typing.gif)
+
+**多公式长对话丝滑滚动**
+
+![多公式长对话滚动演示](./docs/images/demo-scroll.gif)
+
+**浅色 / 深色原生界面、控制面板与全文内存闪搜（`Alt+F`）**
+
+![浅色模式实测：节省 92.9k 节点](./docs/images/overview-light.png)
+![深色模式实测：全文内存闪搜与控制面板](./docs/images/overview-dark.png)
 
 ## 功能
 
