@@ -1,0 +1,48 @@
+# Gemini & Notebook Turbo
+
+[![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-e8edf3?style=flat-square)](./README.md)
+[![English](https://img.shields.io/badge/English-0b57d0?style=flat-square)](./README.en.md)
+[![v1.0.0](https://img.shields.io/badge/version-1.0.0-0b57d0?style=flat-square)](https://github.com/HeidiZhang192839/gemini-notebook-turbo/releases/tag/v1.0.0)
+[![License: MIT](https://img.shields.io/badge/license-MIT-444746?style=flat-square)](./LICENSE)
+[![Tests](https://img.shields.io/badge/tests-60%20passing-188038?style=flat-square)](#development--tests)
+
+A zero-dependency userscript that eliminates lag in long **Gemini Web** and **NotebookLM** conversations. Single file, native Gemini Material 3 UI, automatic light/dark theme sync.
+
+![Control Panel & Chat Column Width Slider](./docs/images/overview-light.png)
+![Dark Theme: Right-Side Timeline Rail & Instant Search](./docs/images/overview-dark.png)
+
+## Features
+
+- **Smooth Long Conversations**: Parks offscreen turns in detached `DocumentFragment`s, trims hidden MathML and collapsed `<model-thoughts>`, and keeps active DOM lightweight.
+- **Faster Cold Start**: Skips initial offscreen layout and caches KaTeX formulas & sanitized templates locally in `IndexedDB`.
+- **Custom Chat Column Width**: Live slider (`560–2000 px`) with one-click reset to native width.
+- **Right-Side Timeline Rail**: Hover to preview any turn, click or drag to jump instantly, auto-adjusting around sidebars and Canvas.
+- **Instant Memory Search (`Alt+F`)**: Search across both live and hibernated turns and jump straight to the match.
+- **Notebook Focus Options**: One-click toggles to hide side panels or inline source cards.
+
+## Install
+
+1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
+2. Click **[Install gemini-notebook-turbo.user.js](https://raw.githubusercontent.com/HeidiZhang192839/gemini-notebook-turbo/main/gemini-notebook-turbo.user.js)** and confirm in your extension (auto-updates enabled).
+3. Refresh [gemini.google.com](https://gemini.google.com/) or [notebooklm.google.com](https://notebooklm.google.com/) — look for `✦ Gemini Turbo` in the bottom-right corner.
+
+## Shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| `Alt + F` | Open instant full-chat search |
+| `Alt + ↑` / `Alt + ↓` | Jump to previous / next turn |
+| Bottom-right pill / `Esc` | Toggle settings panel |
+
+## How It Works
+
+![Four-Layer Optimization Pipeline](./docs/images/architecture.svg)
+
+Runs 100% locally with zero network requests; switch the preset to Off at any time to restore the page cleanly.
+
+## Development & Tests
+
+```bash
+node --check gemini-notebook-turbo.user.js
+node --test tests/gemini-notebook-turbo.test.cjs
+```
