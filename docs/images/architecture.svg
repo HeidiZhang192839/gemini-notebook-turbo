@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Gemini &amp; Notebook Turbo 架构图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafd"/>
+      <stop offset="100%" stop-color="#f0f4f9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b57d0"/>
+      <stop offset="100%" stop-color="#4285f4"/>
+    </linearGradient>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0b57d0" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#747775"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="430" rx="22" fill="url(#bg)" stroke="#dde3ea" stroke-width="1"/>
+
+  <!-- Header -->
+  <g transform="translate(32, 26)">
+    <path d="M12 2C12.4 7.8 16.2 11.6 22 12C16.2 12.4 12.4 16.2 12 22C11.6 16.2 7.8 12.4 2 12C7.8 11.6 11.6 7.8 12 2Z" fill="#0b57d0"/>
+    <text x="32" y="17" font-family="'Google Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" font-weight="600" fill="#1f1f1f">Gemini &amp; Notebook Turbo · 四层无损优化流水线</text>
+    <text x="32" y="36" font-family="'Google Sans Text', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" fill="#444746">零外部依赖 · Trusted Types 合规 · 仅用标准 Web API · 关闭或销毁 100% 无损复原</text>
+    <rect x="760" y="2" width="136" height="28" rx="14" fill="#d3e3fd"/>
+    <text x="828" y="20" text-anchor="middle" font-family="'Google Sans', system-ui, sans-serif" font-size="12" font-weight="600" fill="#0842a0">v1.0.0 · Single File</text>
+  </g>
+
+  <!-- 4 Cards -->
+  <!-- Card 1 -->
+  <g transform="translate(32, 86)" filter="url(#shadow)">
+    <rect width="206" height="252" rx="18" fill="#ffffff" stroke="#e1e3e1"/>
+    <rect x="14" y="14" width="68" height="22" rx="11" fill="#d3e3fd"/>
+    <text x="48" y="29" text-anchor="middle" font-family="'Google Sans', system-ui, sans-serif" font-size="11" font-weight="600" fill="#0842a0">LAYER 01</text>
+    <text x="16" y="58" font-family="'Google Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="15" font-weight="600" fill="#1f1f1f">冷启动与缓存加速</text>
+    <text x="16" y="76" font-family="'Google Sans Text', system-ui, sans-serif" font-size="11.5" fill="#444746">document-start 抢先介入</text>
+    <line x1="16" y1="88" x2="190" y2="88" stroke="#e8edf3"/>
+    <g font-family="'Google Sans Text', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12" fill="#303030">
+      <circle cx="22" cy="110" r="3" fill="#0b57d0"/><text x="32" y="114">冷启动 CSS 护盾</text>
+      <text x="32" y="130" font-size="11" fill="#5f6368">首屏跳过旧轮次排版</text>
+      <circle cx="22" cy="154" r="3" fill="#0b57d0"/><text x="32" y="158">KaTeX &amp; 净化记忆化</text>
+      <text x="32" y="174" font-size="11" fill="#5f6368">复用公式与模板子树</text>
+      <circle cx="22" cy="198" r="3" fill="#0b57d0"/><text x="32" y="202">IndexedDB 持久化</text>
+      <text x="32" y="218" font-size="11" fill="#5f6368">安全白名单序列化缓存</text>
+      <text x="32" y="236" font-size="11" fill="#5f6368">自动解绑防内存驻留</text>
+    </g>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <line x1="242" y1="212" x2="262" y2="212" stroke="#747775" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Card 2 -->
+  <g transform="translate(268, 86)" filter="url(#shadow)">
+    <rect width="206" height="252" rx="18" fill="#ffffff" stroke="#e1e3e1"/>
+    <rect x="14" y="14" width="68" height="22" rx="11" fill="#d3e3fd"/>
+    <text x="48" y="29" text-anchor="middle" font-family="'Google Sans', system-ui, sans-serif" font-size="11" font-weight="600" fill="#0842a0">LAYER 02</text>
+    <text x="16" y="58" font-family="'Google Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="15" font-weight="600" fill="#1f1f1f">样式表与渲染隔离</text>
+    <text x="16" y="76" font-family="'Google Sans Text', system-ui, sans-serif" font-size="11.5" fill="#444746">消除全树样式重算风暴</text>
+    <line x1="16" y1="88" x2="190" y2="88" stroke="#e8edf3"/>
+    <g font-family="'Google Sans Text', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12" fill="#303030">
+      <circle cx="22" cy="110" r="3" fill="#0b57d0"/><text x="32" y="114">@scope 边界手术</text>
+      <text x="32" y="130" font-size="11" fill="#5f6368">隔离 KaTeX 与脚注子树</text>
+      <circle cx="22" cy="154" r="3" fill="#0b57d0"/><text x="32" y="158">:has() 选择器护盾</text>
+      <text x="32" y="174" font-size="11" fill="#5f6368">head 同步拦截重排规则</text>
+      <circle cx="22" cy="198" r="3" fill="#0b57d0"/><text x="32" y="202">GPU 减负与懒图加载</text>
+      <text x="32" y="218" font-size="11" fill="#5f6368">contain / content-visibility</text>
+      <text x="32" y="236" font-size="11" fill="#5f6368">去毛玻璃、波纹与异步图</text>
+    </g>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <line x1="478" y1="212" x2="498" y2="212" stroke="#747775" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Card 3 -->
+  <g transform="translate(504, 86)" filter="url(#shadow)">
+    <rect width="206" height="252" rx="18" fill="#ffffff" stroke="#e1e3e1"/>
+    <rect x="14" y="14" width="68" height="22" rx="11" fill="#d3e3fd"/>
+    <text x="48" y="29" text-anchor="middle" font-family="'Google Sans', system-ui, sans-serif" font-size="11" font-weight="600" fill="#0842a0">LAYER 03</text>
+    <text x="16" y="58" font-family="'Google Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="15" font-weight="600" fill="#1f1f1f">节点休眠与防跳屏</text>
+    <text x="16" y="76" font-family="'Google Sans Text', system-ui, sans-serif" font-size="11.5" fill="#444746">动态预算控住 DOM 规模</text>
+    <line x1="16" y1="88" x2="190" y2="88" stroke="#e8edf3"/>
+    <g font-family="'Google Sans Text', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12" fill="#303030">
+      <circle cx="22" cy="110" r="3" fill="#0b57d0"/><text x="32" y="114">离线 Fragment 停泊</text>
+      <text x="32" y="130" font-size="11" fill="#5f6368">保留外壳，不破 Angular</text>
+      <circle cx="22" cy="154" r="3" fill="#0b57d0"/><text x="32" y="158">MathML / 思考区卸载</text>
+      <text x="32" y="174" font-size="11" fill="#5f6368">折叠区离线，点击即恢复</text>
+      <circle cx="22" cy="198" r="3" fill="#0b57d0"/><text x="32" y="202">流式降载 &amp; 锚点补偿</text>
+      <text x="32" y="218" font-size="11" fill="#5f6368">回滚唤醒自动修正 scrollTop</text>
+      <text x="32" y="236" font-size="11" fill="#5f6368">滚动指针盾避免悬停重绘</text>
+    </g>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <line x1="714" y1="212" x2="734" y2="212" stroke="#747775" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Card 4 -->
+  <g transform="translate(740, 86)" filter="url(#shadow)">
+    <rect width="188" height="252" rx="18" fill="#ffffff" stroke="#e1e3e1"/>
+    <rect x="14" y="14" width="68" height="22" rx="11" fill="#d3e3fd"/>
+    <text x="48" y="29" text-anchor="middle" font-family="'Google Sans', system-ui, sans-serif" font-size="11" font-weight="600" fill="#0842a0">LAYER 04</text>
+    <text x="16" y="58" font-family="'Google Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="15" font-weight="600" fill="#1f1f1f">原生 M3 交互增强</text>
+    <text x="16" y="76" font-family="'Google Sans Text', system-ui, sans-serif" font-size="11.5" fill="#444746">Shadow DOM 自动同步明暗</text>
+    <line x1="16" y1="88" x2="172" y2="88" stroke="#e8edf3"/>
+    <g font-family="'Google Sans Text', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12" fill="#303030">
+      <circle cx="22" cy="110" r="3" fill="#0b57d0"/><text x="32" y="114">右侧对话快捷拉条</text>
+      <text x="32" y="130" font-size="11" fill="#5f6368">悬停预览 / 拖动跳转</text>
+      <circle cx="22" cy="154" r="3" fill="#0b57d0"/><text x="32" y="158">对话栏宽度滑块</text>
+      <text x="32" y="174" font-size="11" fill="#5f6368">560–2000px 实时调节</text>
+      <circle cx="22" cy="198" r="3" fill="#0b57d0"/><text x="32" y="202">全文内存闪搜</text>
+      <text x="32" y="218" font-size="11" fill="#5f6368">Alt+F 穿透休眠轮次</text>
+      <text x="32" y="236" font-size="11" fill="#5f6368">Alt+↑/↓ 键盘切轮次</text>
+    </g>
+  </g>
+
+  <!-- Bottom Safety Bar -->
+  <g transform="translate(32, 358)">
+    <rect width="896" height="46" rx="14" fill="#ffffff" stroke="#e1e3e1"/>
+    <text x="20" y="28" font-family="'Google Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0b57d0">安全与兼容边界</text>
+    <text x="132" y="28" font-family="'Google Sans Text', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12" fill="#444746">覆盖 gemini.google.com · gemini.google.com/notebook/* · notebooklm.google.com  |  无任何外部请求  |  不读取/上传聊天隐私  |  60 项自动化测试</text>
+  </g>
+</svg>
