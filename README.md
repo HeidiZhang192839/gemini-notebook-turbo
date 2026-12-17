@@ -1,7 +1,10 @@
 # Gemini & Notebook Turbo
 
-[![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-0b57d0?style=flat-square)](./README.md)
-[![English](https://img.shields.io/badge/English-e8edf3?style=flat-square)](./README.en.md)
+<p>
+  <a href="./README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-0b57d0?style=for-the-badge" height="32" alt="中文"></a>&nbsp;
+  <a href="./README.en.md"><img src="https://img.shields.io/badge/English-e8edf3?style=for-the-badge" height="32" alt="English"></a>
+</p>
+
 [![v1.0.0](https://img.shields.io/badge/version-1.0.0-0b57d0?style=flat-square)](https://github.com/HeidiZhang192839/gemini-notebook-turbo/releases/tag/v1.0.0)
 [![License: MIT](https://img.shields.io/badge/license-MIT-444746?style=flat-square)](./LICENSE)
 [![Tests](https://img.shields.io/badge/tests-60%20passing-188038?style=flat-square)](#开发与测试)
