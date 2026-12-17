@@ -1,7 +1,7 @@
 # Gemini & Notebook Turbo
 
 <p>
-  <a href="./README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-0b57d0?style=for-the-badge" height="32" alt="中文"></a>&nbsp;
+  <a href="https://github.com/HeidiZhang192839/gemini-notebook-turbo"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-0b57d0?style=for-the-badge" height="32" alt="中文"></a>&nbsp;
   <a href="./README.en.md"><img src="https://img.shields.io/badge/English-e8edf3?style=for-the-badge" height="32" alt="English"></a>
 </p>
 
